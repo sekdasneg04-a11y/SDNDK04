@@ -1,0 +1,6 @@
+{
+  "name": "Sistem Informasi Administrasi Sekolah - SDN Duri Kosambi 04 Pagi",
+  "description": "Sistem Informasi Administrasi Terpadu SD Negeri Duri Kosambi 04 Pagi (NPSN: 20202080) untuk pengelolaan arsip, surat masuk, surat keluar & pembuatan surat PDF otomatis, data siswa, absensi, dan laporan sekolah.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

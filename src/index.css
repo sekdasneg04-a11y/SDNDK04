@@ -1,0 +1,88 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-body: 'DM Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+    --brand-primary: #0B4EA2;
+    --brand-primary-hover: #083D82;
+    --brand-teal: #007D99;
+    --brand-surface: #FFFFFF;
+    --brand-canvas: #F5F7FA;
+  }
+
+  body {
+    font-family: var(--font-body);
+    background-color: var(--brand-canvas);
+    color: #0F172A;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono, .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Official Print Styles: A4 & F4 Landscape/Portrait */
+@page {
+  size: A4 portrait;
+  margin: 15mm 18mm 18mm 18mm;
+}
+
+@page f4-landscape {
+  size: 330mm 215mm;
+  margin: 8mm;
+}
+
+@page f4-portrait {
+  size: 215mm 330mm;
+  margin: 12mm 16mm;
+}
+
+@page a4-landscape {
+  size: A4 landscape;
+  margin: 10mm;
+}
+
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only-sheet {
+    box-shadow: none !important;
+    border: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    max-width: none !important;
+  }
+
+  .print-f4-landscape {
+    page: f4-landscape;
+    width: 100% !important;
+  }
+
+  .print-f4-portrait {
+    page: f4-portrait;
+  }
+
+  .print-a4-landscape {
+    page: a4-landscape;
+  }
+
+  .letter-page-break {
+    break-before: page;
+    page-break-before: always;
+  }
+}
+
